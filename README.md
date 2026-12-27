@@ -1,22 +1,7 @@
-### Hi there 👋 I am Zhuoran (Andrew) Su, a Software Engineer at Meta/Instagram. 
+# Andrew Su
 
-https://andreative.com/
+I'm a software engineer at Meta. [ANDREATIVE](https://andreative.com) is my personal project — I write the software and sell it myself.
 
-https://andrewsu.andreative.com/
+At Meta, I work in Instagram, optimizing your experience with ads. Before that, Bloomberg in New York, and computer science at Northwestern.
 
-[![Andrew(Zhuoran)'s GitHub stats](https://github-readme-stats.vercel.app/api?username=ZhuoranS)](https://github.com/ZhuoranS/github-readme-stats)
-
-<!--
-**ZhuoranS/ZhuoranS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Website](https://andrewsu.andreative.com) · [hello@andreative.com](mailto:hello@andreative.com) · [LinkedIn](https://www.linkedin.com/in/zrsu)
